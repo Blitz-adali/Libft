@@ -66,4 +66,4 @@ typedef struct s_list
 
 ## AI usage
 
-AI was used only to structure and polish this README. All source code was implemented, tested and validated manually.
+The original implementation was written manually. Subsequent maintenance fixes and regression tests were assisted by AI and checked with targeted compilation, sanitizer and allocation-failure tests.
